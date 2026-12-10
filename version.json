@@ -1,7 +1,7 @@
 {
-    "version":  "1.7.5",
-    "build":  73,
-    "url":  "https://github.com/hoangkienpr/HK-Super-Tools-releases/releases/download/v1.7.5/HK-Super-Tools-v1.7.5.apk",
+    "version":  "1.7.6",
+    "build":  74,
+    "url":  "https://github.com/hoangkienpr/HK-Super-Tools-releases/releases/download/v1.7.6/HK-Super-Tools-v1.7.6.apk",
     "notes":  "\u0027Nhúng Shizuku server: tự khởi động bằng Root hoặc Wireless debugging (tự dò cổng ghép nối), không cần app Shizuku riêng.\u0027,",
-    "size":  151239759
+    "size":  151239755
 }
