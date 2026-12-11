@@ -1,7 +1,7 @@
 {
-    "version":  "1.7.7",
-    "build":  76,
-    "url":  "https://github.com/hoangkienpr/HK-Super-Tools-releases/releases/download/v1.7.7/HK-Super-Tools-v1.7.7.apk",
-    "notes":  "NÂNG CẤP CHINESE BLOATWARE",
-    "size":  151257767
+    "version":  "1.7.8",
+    "build":  77,
+    "url":  "https://github.com/hoangkienpr/HK-Super-Tools-releases/releases/download/v1.7.8/HK-Super-Tools-v1.7.8.apk",
+    "notes":  "nâng cấp Permission screen . thêm DEX Tweak ...",
+    "size":  151351251
 }
