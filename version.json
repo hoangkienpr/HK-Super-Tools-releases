@@ -1,7 +1,7 @@
 {
-    "version":  "1.8.2",
-    "build":  82,
-    "url":  "https://github.com/hoangkienpr/HK-Super-Tools-releases/releases/download/v1.8.2/HK-Super-Tools-v1.8.2.apk",
-    "notes":  "ARSC Editor nâng cấp, Boot \u0026 Partition mở rộng, SQLite Editor, Archive RAR/7z/TAR",
-    "size":  151705133
+    "version":  "1.8.3",
+    "build":  83,
+    "url":  "https://github.com/hoangkienpr/HK-Super-Tools-releases/releases/download/v1.8.3/HK-Super-Tools-v1.8.3.apk",
+    "notes":  "update các type nén",
+    "size":  151815269
 }
