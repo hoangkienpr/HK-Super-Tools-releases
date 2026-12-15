@@ -1,7 +1,7 @@
 {
-    "version":  "1.8.8",
-    "build":  88,
-    "url":  "https://github.com/hoangkienpr/HK-Super-Tools-releases/releases/download/v1.8.8/HK-Super-Tools-v1.8.8.apk",
-    "notes":  "Update Audio Player",
-    "size":  152187393
+    "version":  "1.8.9",
+    "build":  89,
+    "url":  "https://github.com/hoangkienpr/HK-Super-Tools-releases/releases/download/v1.8.9/HK-Super-Tools-v1.8.9.apk",
+    "notes":  "FIX PAGEVIEW , SYSTEMUI TUNER ,  FAMILY HUB ĐANG LỖI YOUTUBE",
+    "size":  152230661
 }
