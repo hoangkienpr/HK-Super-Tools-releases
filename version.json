@@ -1,7 +1,7 @@
 {
-    "version":  "1.9.2",
-    "build":  92,
-    "url":  "https://github.com/hoangkienpr/HK-Super-Tools-releases/releases/download/v1.9.2/HK-Super-Tools-v1.9.2.apk",
-    "notes":  "update youtube resolve",
-    "size":  152704857
+    "version":  "1.9.3",
+    "build":  93,
+    "url":  "https://github.com/hoangkienpr/HK-Super-Tools-releases/releases/download/v1.9.3/HK-Super-Tools-v1.9.3.apk",
+    "notes":  "Nâng cấp bật server shizuku, cấp quyền shizuku cho app này bằng PC , điện thoại khác qua OTG hoặc WIFI.",
+    "size":  152706529
 }
