@@ -1,7 +1,7 @@
 {
-    "version":  "1.9.9",
-    "build":  99,
-    "url":  "https://github.com/hoangkienpr/HK-Super-Tools-releases/releases/download/v1.9.9/HK-Super-Tools-v1.9.9.apk",
-    "notes":  "update cache YT",
-    "size":  66047888
+    "version":  "2.0.0",
+    "build":  100,
+    "url":  "https://github.com/hoangkienpr/HK-Super-Tools-releases/releases/download/v2.0.0/HK-Super-Tools-v2.0.0.apk",
+    "notes":  "Update UI, REMOTE, HK Music",
+    "size":  72180605
 }
