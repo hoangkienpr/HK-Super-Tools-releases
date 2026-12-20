@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.3",
-    "build":  103,
-    "url":  "https://github.com/hoangkienpr/HK-Super-Tools-releases/releases/download/v2.0.3/HK-Super-Tools-v2.0.3.apk",
-    "notes":  "update Kho HK App",
-    "size":  66095693
+    "version":  "2.0.4",
+    "build":  104,
+    "url":  "https://github.com/hoangkienpr/HK-Super-Tools-releases/releases/download/v2.0.4/HK-Super-Tools-v2.0.4.apk",
+    "notes":  "Remote hợp nhất.\u0027, Shizuku Tool hợp nhất.\u0027,\u0027Kho HK App, tải bản mới nhất các app do Hoàng Kiện phát triển.\u0027,\u0027ADB Tool: thêm nút cài HK Music và HK YouTube trực tiếp lên máy B từ GitHub.\u0027,\u0027Ghi màn hình: thêm FPS/bitrate, đếm ngược sau khi cấp quyền, tạm dừng, cắt và đặt tên file.",
+    "size":  66099989
 }
