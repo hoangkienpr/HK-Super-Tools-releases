@@ -1,7 +1,7 @@
 {
-    "version":  "2.1.4",
-    "build":  114,
-    "url":  "https://github.com/hoangkienpr/HK-Super-Tools-releases/releases/download/v2.1.4/HK-Super-Tools-v2.1.4.apk",
-    "notes":  "update KHO HK APP",
-    "size":  66174237
+    "version":  "2.1.5",
+    "build":  115,
+    "url":  "https://github.com/hoangkienpr/HK-Super-Tools-releases/releases/download/v2.1.5/HK-Super-Tools-v2.1.5.apk",
+    "notes":  "fix xung đột Shizuku stock",
+    "size":  66178165
 }
